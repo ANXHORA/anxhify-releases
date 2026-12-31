@@ -26,25 +26,25 @@
 
 ## ⬇️ Download the latest
 
-**[➡️ Releases — Latest](https://github.com/ANXHORA/anxhify-releases/releases/latest)** · current version **v3.3.2**
+**[➡️ Releases — Latest](https://github.com/ANXHORA/anxhify-releases/releases/latest)** · current version **v3.3.5**
 
 | Build | File | Size | Pick it if… |
 |---|---|---|---|
-| 🟢 **Recommended** · arm64 | [`ANXHIFY-v3.3.2-arm64-v8a.apk`](https://github.com/ANXHORA/anxhify-releases/releases/download/v3.3.2/ANXHIFY-v3.3.2-arm64-v8a.apk) | 48.1 MB | almost every phone made since ~2016 |
-| Universal | [`ANXHIFY-v3.3.2.apk`](https://github.com/ANXHORA/anxhify-releases/releases/download/v3.3.2/ANXHIFY-v3.3.2.apk) | 86.4 MB | you are not sure — works on every phone |
-| 32-bit | [`ANXHIFY-v3.3.2-armeabi-v7a.apk`](https://github.com/ANXHORA/anxhify-releases/releases/download/v3.3.2/ANXHIFY-v3.3.2-armeabi-v7a.apk) | 41.9 MB | older or budget 32-bit phones |
-| Emulator / x86 | [`ANXHIFY-v3.3.2-x86_64.apk`](https://github.com/ANXHORA/anxhify-releases/releases/download/v3.3.2/ANXHIFY-v3.3.2-x86_64.apk) | 50.5 MB | emulators and x86 tablets |
+| 🟢 **Recommended** · arm64 | [`ANXHIFY-v3.3.5-arm64-v8a.apk`](https://github.com/ANXHORA/anxhify-releases/releases/download/v3.3.5/ANXHIFY-v3.3.5-arm64-v8a.apk) | 45.7 MB | almost every phone made since ~2016 |
+| Universal | [`ANXHIFY-v3.3.5.apk`](https://github.com/ANXHORA/anxhify-releases/releases/download/v3.3.5/ANXHIFY-v3.3.5.apk) | 83.9 MB | you are not sure — works on every phone |
+| 32-bit | [`ANXHIFY-v3.3.5-armeabi-v7a.apk`](https://github.com/ANXHORA/anxhify-releases/releases/download/v3.3.5/ANXHIFY-v3.3.5-armeabi-v7a.apk) | 39.4 MB | older or budget 32-bit phones |
+| Emulator / x86 | [`ANXHIFY-v3.3.5-x86_64.apk`](https://github.com/ANXHORA/anxhify-releases/releases/download/v3.3.5/ANXHIFY-v3.3.5-x86_64.apk) | 48.0 MB | emulators and x86 tablets |
 
 Every release also carries **`latest.json`** (the manifest the in-app updater reads) and **`changelog.json`** (the notes the app shows).
 
 | | |
 |---|---|
 | Package | `com.anxhora.anxhify` |
-| Version | 3.3.2 (version code 30302) |
+| Version | 3.3.5 (version code 30305) |
 | Requires | Android 8.0 (API 26) or newer |
 | Signing | APK Signature Scheme v2 |
 
-> 📺 **Android TV** — the TV build is not part of v3.3.2; it ships with the next release. On a TV, sign-in is approved from a phone at **[id.anxhora.shop/mytv](https://id.anxhora.shop/mytv)**.
+> 📺 **Android TV** — the TV module ships in the source and now signs in by scanning a QR code with your phone (ANXHORA ID); approval is at **[id.anxhora.shop/mytv](https://id.anxhora.shop/mytv)**. A separate TV APK is not attached to this release yet.
 
 ---
 
@@ -61,8 +61,8 @@ Every release also carries **`latest.json`** (the manifest the in-app updater re
 Each release lists the SHA-256 of every artefact in its notes, and the same hashes live in `latest.json`.
 
 ```bash
-sha256sum ANXHIFY-v3.3.2-arm64-v8a.apk        # Linux / macOS
-certutil -hashfile ANXHIFY-v3.3.2-arm64-v8a.apk SHA256   # Windows
+sha256sum ANXHIFY-v3.3.5-arm64-v8a.apk        # Linux / macOS
+certutil -hashfile ANXHIFY-v3.3.5-arm64-v8a.apk SHA256   # Windows
 ```
 
 The value must match the one on the release page **exactly**.
@@ -105,7 +105,10 @@ Nothing is ever published on another repository or host. If a build is not on th
 
 | Version | Published | Highlights |
 |---|---|---|
-| **v3.3.2** | 2026-12-29 | **Latest.** Rebuilt engine, fully ANXHIFY-branded · ANXHORA ID sign-in with Google via `id.anxhora.shop` · intro animation · lyrics translation defaults to English (language selectable) · title-by-title fixes · ABI splits · re-signed with the original key so it installs over 3.3.1 |
+| **v3.3.5** | 2026-12-31 | **Latest.** ANXHORA ID sign-in opens in the browser with the account picker and returns to the app · shared lyrics image/video no longer carry the logo mark · video/audio switch is a permanent setting that fetches the video for audio-only songs · comments fixed · no Sign in with Google card in Settings · every path on `anxhify.anxhora.shop` opens the app · Listen Together works without ANXHORA ID · TV QR sign-in with synced settings · refreshed default settings |
+| v3.3.4 | 2026-12-30 | ANXHIFY monogram on home (no Santa cap) · home banner is ANXHORA ID · old ANXHIFY next-song radio queue as the only next-song chooser · AI radio and home recommendations (needs a provider key) · logo on the lyrics view and a larger one on the share card |
+| v3.3.3 | 2026-12-30 | Jam (Listen Together) with rooms, invites and chat · ANXHIFY AI screen · backup and restore · Hinglish translation · lock-screen and notification work |
+| v3.3.2 | 2026-12-29 | Rebuilt engine, fully ANXHIFY-branded · ANXHORA ID sign-in with Google via `id.anxhora.shop` · intro animation · lyrics translation defaults to English (language selectable) · title-by-title fixes · ABI splits · re-signed with the original key so it installs over 3.3.1 |
 | v3.3.1 | 2026-12-16 | Sharing fixed · video button always present · fullscreen video fills the screen · correct video formats per device · Jam invites ask first · CONNECT device discovery fixed |
 | v3.3.0 | 2026-12-15 | Spotify inside the app · word-by-word lyrics · Hinglish + romanized Punjabi word timestamps · Jam chat · edge-to-edge fullscreen video · comments in the player menu |
 | v3.2.5 | 2026-09-30 | Sign-in completes inside the app |
