@@ -26,27 +26,27 @@
 
 ## ⬇️ Download the latest
 
-**[➡️ Releases — Latest](https://github.com/ANXHORA/anxhify-releases/releases/latest)** · current version **v3.3.8**
+**[➡️ Releases — Latest](https://github.com/ANXHORA/anxhify-releases/releases/latest)** · current version **v3.4.0**
 
 | Build | File | Size | Pick it if… |
 |---|---|---|---|
-| 🟢 **Recommended** · arm64 | [`ANXHIFY-v3.3.8-arm64-v8a.apk`](https://github.com/ANXHORA/anxhify-releases/releases/download/v3.3.8/ANXHIFY-v3.3.8-arm64-v8a.apk) | 45.8 MB | almost every phone made since ~2016 |
-| Universal | [`ANXHIFY-v3.3.8.apk`](https://github.com/ANXHORA/anxhify-releases/releases/download/v3.3.8/ANXHIFY-v3.3.8.apk) | 84.0 MB | you are not sure — works on every phone |
-| 32-bit | [`ANXHIFY-v3.3.8-armeabi-v7a.apk`](https://github.com/ANXHORA/anxhify-releases/releases/download/v3.3.8/ANXHIFY-v3.3.8-armeabi-v7a.apk) | 39.5 MB | older or budget 32-bit phones |
-| Emulator / x86 | [`ANXHIFY-v3.3.8-x86_64.apk`](https://github.com/ANXHORA/anxhify-releases/releases/download/v3.3.8/ANXHIFY-v3.3.8-x86_64.apk) | 48.1 MB | emulators and x86 tablets |
-| 📺 Android TV | [`ANXHIFY-TV-v3.3.8.apk`](https://github.com/ANXHORA/anxhify-releases/releases/download/v3.3.8/ANXHIFY-TV-v3.3.8.apk) | 70.6 MB | Android TV / Google TV |
-| 🖥️ Windows PC | [`ANXHIFY-Setup-3.3.8-win-x64.exe`](https://github.com/ANXHORA/anxhify-releases/releases/download/v3.3.8/ANXHIFY-Setup-3.3.8-win-x64.exe) | 141.5 MB | Windows 10/11 x64 desktop app (installer) |
+| 🟢 **Recommended** · arm64 | [`ANXHIFY-v3.4.0-arm64-v8a.apk`](https://github.com/ANXHORA/anxhify-releases/releases/download/v3.4.0/ANXHIFY-v3.4.0-arm64-v8a.apk) | 45.6 MB | almost every phone made since ~2016 |
+| Universal | [`ANXHIFY-v3.4.0.apk`](https://github.com/ANXHORA/anxhify-releases/releases/download/v3.4.0/ANXHIFY-v3.4.0.apk) | 83.9 MB | you are not sure — works on every phone |
+| 32-bit | [`ANXHIFY-v3.4.0-armeabi-v7a.apk`](https://github.com/ANXHORA/anxhify-releases/releases/download/v3.4.0/ANXHIFY-v3.4.0-armeabi-v7a.apk) | 39.3 MB | older or budget 32-bit phones |
+| Emulator / x86 | [`ANXHIFY-v3.4.0-x86_64.apk`](https://github.com/ANXHORA/anxhify-releases/releases/download/v3.4.0/ANXHIFY-v3.4.0-x86_64.apk) | 48.0 MB | emulators and x86 tablets |
+| 📺 Android TV | [`ANXHIFY-TV-v3.4.0.apk`](https://github.com/ANXHORA/anxhify-releases/releases/download/v3.4.0/ANXHIFY-TV-v3.4.0.apk) | 70.4 MB | Android TV / Google TV |
+| 🖥️ Windows PC | [`ANXHIFY-Setup-3.4.0-win-x64.exe`](https://github.com/ANXHORA/anxhify-releases/releases/download/v3.4.0/ANXHIFY-Setup-3.4.0-win-x64.exe) | 141.5 MB | Windows 10/11 x64 desktop app (installer) |
 
 Every release also carries **`latest.json`** (the manifest the in-app updater reads) and **`changelog.json`** (the notes the app shows).
 
 | | |
 |---|---|
 | Package | `com.anxhora.anxhify` |
-| Version | 3.3.8 (version code 30308) |
+| Version | 3.4.0 (version code 30400) |
 | Requires | Android 8.0 (API 26) or newer |
 | Signing | APK Signature Scheme v2 |
 
-> 📺 **Android TV** — `ANXHIFY-TV-v3.3.8.apk` (package `com.anxhora.anxhify.tv`) signs in by scanning a QR code with your phone (ANXHORA ID); approval is at **[id.anxhora.shop/mytv](https://id.anxhora.shop/mytv)**.
+> 📺 **Android TV** — `ANXHIFY-TV-v3.4.0.apk` (package `com.anxhora.anxhify.tv`) signs in by scanning a QR code with your phone (ANXHORA ID); approval is at **[id.anxhora.shop/mytv](https://id.anxhora.shop/mytv)**.
 > 🖥️ **Windows PC** — the installer is the desktop app (Electron). It signs in with ANXHORA ID by QR code scanned with your phone, or through the browser.
 
 ---
@@ -64,8 +64,8 @@ Every release also carries **`latest.json`** (the manifest the in-app updater re
 Each release lists the SHA-256 of every artefact in its notes, and the same hashes live in `latest.json`.
 
 ```bash
-sha256sum ANXHIFY-v3.3.8-arm64-v8a.apk        # Linux / macOS
-certutil -hashfile ANXHIFY-v3.3.8-arm64-v8a.apk SHA256   # Windows
+sha256sum ANXHIFY-v3.4.0-arm64-v8a.apk        # Linux / macOS
+certutil -hashfile ANXHIFY-v3.4.0-arm64-v8a.apk SHA256   # Windows
 ```
 
 The value must match the one on the release page **exactly**.
@@ -108,7 +108,8 @@ Nothing is ever published on another repository or host. If a build is not on th
 
 | Version | Published | Highlights |
 |---|---|---|
-| **v3.3.8** | 2026-12-31 | **Latest.** Native Google sign-in in the app (ANXHORA ID) · sign-in returns through a short-lived single-use code exchanged by the app · Listen Together / Jam / Party are one feature on one server · three-dot "Convert to video" back, video/audio switch removed · in-app updater installs the phone APK (was the TV APK) · recommendation notifications fixed · desktop Jam fixed and the old party server removed |
+| **v3.4.0** | 2027-01-01 | **Latest.** Jam is the only name - Listen Together and Party wording removed · PC: the app updates itself (silent download, verified, installed automatically; Check for Updates in About) |
+| v3.3.8 | 2026-12-31 | Native Google sign-in in the app (ANXHORA ID) · sign-in returns through a short-lived single-use code exchanged by the app · Listen Together / Jam / Party are one feature on one server · three-dot "Convert to video" back, video/audio switch removed · in-app updater installs the phone APK (was the TV APK) · recommendation notifications fixed · desktop Jam fixed and the old party server removed |
 | v3.3.7 | 2026-12-31 | TV: D-pad complete - every screen, dialog and control reachable, Left/Right steps setting values, equalizer faders no longer a focus trap, detail pages focus while loading, now playing and back handling fixed · TV QR sign-in · phone + TV APKs in this release · desktop remains 3.3.6 |
 | v3.3.6 | 2026-12-31 | Black glass ANXHIFY icon is the default · PC: sign in with a QR code scanned by the phone, synced settings and YouTube connect follow · PC: browser sign-in returns to the app (`anxhify://auth/callback`) · TV: QR sign-in with ANXHORA ID · TV APK and Windows installer now ship in the release |
 | v3.3.5 | 2026-12-31 | ANXHORA ID sign-in opens in the browser with the account picker · shared lyrics image/video no longer carry the logo mark · video/audio switch is a permanent setting · comments fixed · no Sign in with Google card in Settings · every path on `anxhify.anxhora.shop` opens the app · Listen Together works without ANXHORA ID · TV QR sign-in · refreshed defaults |
